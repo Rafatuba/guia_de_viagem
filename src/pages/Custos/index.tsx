@@ -1,7 +1,10 @@
+import Card1Custos from "../../components/Card1Custos";
+
 export default function Custos() {
   return (
-    <div className="flex flex-col items-center justify-center gap-3 pt-16">
-      <h1> Página de Custos</h1>
+    <div className="flex flex-col items-start justify-center gap-3 pt-16 pb-20">
+      <h1 className="text-2xl font-bold"> Combustível e Custos</h1>
+      <Card1Custos />
     </div>
   );
 }
