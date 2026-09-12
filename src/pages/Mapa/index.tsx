@@ -1,6 +1,6 @@
 import { NavLink } from "react-router-dom";
 import { LocationOn, LocationPin } from "@mui/icons-material";
-import { Button, Card, CardContent, Typography } from "@mui/material";
+import { Button, Card, CardContent, Divider, Typography } from "@mui/material";
 
 export default function Mapa() {
   return (
@@ -38,6 +38,7 @@ export default function Mapa() {
               145 km
             </Typography>
           </CardContent>
+          <Divider sx={{ width: "100%" }} />
           <CardContent
             sx={{
               display: "flex",
@@ -54,6 +55,7 @@ export default function Mapa() {
               330 km
             </Typography>
           </CardContent>
+          <Divider sx={{ width: "100%" }} />
           <CardContent
             sx={{
               display: "flex",
@@ -70,6 +72,7 @@ export default function Mapa() {
               510 km
             </Typography>
           </CardContent>
+          <Divider sx={{ width: "100%" }} />
           <CardContent
             sx={{
               display: "flex",
@@ -86,6 +89,7 @@ export default function Mapa() {
               645 km
             </Typography>
           </CardContent>
+          <Divider sx={{ width: "100%" }} />
           <CardContent
             sx={{
               display: "flex",
