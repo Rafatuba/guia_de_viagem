@@ -100,7 +100,7 @@ export default function CardCalculoCustos() {
                 <Typography sx={{ color: "text.secondary", fontWeight: "500" }}>
                   Distância total
                 </Typography>
-                <Typography sx={{ fontWeight: "600" }}>1.680 km</Typography>
+                <Typography sx={{ fontWeight: "600" }}>1.715 km</Typography>
               </CardContent>
               <Divider />
               <CardContent
@@ -116,7 +116,7 @@ export default function CardCalculoCustos() {
                 <Typography sx={{ color: "text.secondary", fontWeight: "500" }}>
                   Combustível estimado
                 </Typography>
-                <Typography sx={{ fontWeight: "600" }}>129,2 L</Typography>
+                <Typography sx={{ fontWeight: "600" }}>132 L</Typography>
               </CardContent>
             </CardContent>
             <Card
@@ -157,7 +157,7 @@ export default function CardCalculoCustos() {
                       fontWeight: "600",
                     }}
                   >
-                    R$ 813,85
+                    R$ 830,00
                   </Typography>
                 </CardContent>
               </CardContent>
@@ -186,7 +186,7 @@ export default function CardCalculoCustos() {
                 <Typography sx={{ color: "text.secondary", fontWeight: "500" }}>
                   Distância Ida
                 </Typography>
-                <Typography sx={{ fontWeight: "600" }}>840 km</Typography>
+                <Typography sx={{ fontWeight: "600" }}>857 km</Typography>
               </CardContent>
               <Divider />
               <CardContent
@@ -202,7 +202,7 @@ export default function CardCalculoCustos() {
                 <Typography sx={{ color: "text.secondary", fontWeight: "500" }}>
                   Combustível estimado
                 </Typography>
-                <Typography sx={{ fontWeight: "600" }}>64,6 L</Typography>
+                <Typography sx={{ fontWeight: "600" }}>66 L</Typography>
               </CardContent>
             </CardContent>
             <Card
@@ -243,7 +243,7 @@ export default function CardCalculoCustos() {
                       fontWeight: "600",
                     }}
                   >
-                    R$ 406,93
+                    R$ 415,00
                   </Typography>
                 </CardContent>
               </CardContent>

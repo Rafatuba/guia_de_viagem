@@ -27,7 +27,7 @@ export default function CardHomeTriplo() {
           }}
         >
           <Typography sx={{ fontWeight: 600, fontSize: "20px" }}>
-            840 km
+            857 km
           </Typography>
           <Typography sx={{ color: "text.secondary", fontSize: "14px" }}>
             Distância

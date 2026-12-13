@@ -1,10 +1,12 @@
-import { Card, CardContent, Typography } from "@mui/material";
+import { Button, Card, CardContent, Typography } from "@mui/material";
 import NearMeIcon from "@mui/icons-material/NearMe";
 import AccessTimeIcon from "@mui/icons-material/AccessTime";
 import ArrowRightAltIcon from "@mui/icons-material/ArrowRightAlt";
-import Chip from "@mui/material/Chip";
+
+import { NavLink } from "react-router-dom";
 
 import type { Parada } from "../../data/paradas";
+import { LocationOn } from "@mui/icons-material";
 
 interface ParadaCardProps {
   parada: Parada;
@@ -87,18 +89,33 @@ export default function ParadaCard({ parada }: ParadaCardProps) {
         </Typography>
       </CardContent>
 
-      {/* Motivo */}
-      <CardContent>
-        <Chip
-          label={parada.motivo}
-          icon={<Icone sx={{ fontSize: "20px" }} color="success" />}
+      <CardContent
+        sx={{
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "flex-start",
+          justifyContent: "center",
+          paddingBottom: "0 !important",
+        }}
+      >
+        <Typography
           sx={{
-            fontSize: "16px",
-            color: "success.main",
-            backgroundColor: "#e6f4ea",
-            fontWeight: 500,
+            fontWeight: 600,
+            fontSize: "18px",
+            marginLeft: "8px",
           }}
-        />
+        >
+          {parada.localParada}
+        </Typography>
+        <Button
+          component={NavLink}
+          to={parada.rotaUrl || "#"}
+          target="_blank"
+          rel="noopener noreferrer"
+          startIcon={<LocationOn />}
+        >
+          Abrir no Google Maps
+        </Button>
       </CardContent>
     </Card>
   );
